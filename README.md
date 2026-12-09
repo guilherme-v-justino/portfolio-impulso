@@ -1,8 +1,10 @@
 # Portfólio Impulso
 
-Projetos de software desenvolvidos por **Guilherme Vicente Justino**, médico-veterinário e estudante de Ciência de Dados, a partir de problemas do dia a dia da Impulso Fisioterapia Veterinária, em Curitiba.
+Projetos de software desenvolvidos por **Guilherme Vicente Justino**, médico-veterinário e estudante de Ciência de Dados, a partir de necessidades do dia a dia da Impulso Fisioterapia Veterinária, em Curitiba, e de projetos pessoais.
 
-Os projetos seguem em aprimoramento. Este portfólio apresenta o trabalho desenvolvido na clínica por meio de estudos de caso e versões demonstrativas. Os HTMLs publicados usam dados e configurações fictícios para mostrar como as ferramentas funcionam.
+Os projetos seguem em aprimoramento. Este portfólio apresenta esse trabalho por meio de estudos de caso e versões demonstrativas. Os HTMLs publicados usam dados e configurações fictícios para mostrar como as ferramentas funcionam.
+
+## Projetos da Impulso
 
 | Projeto | O que resolve | Tecnologias | Onde ver |
 | --- | --- | --- | --- |
@@ -11,6 +13,27 @@ Os projetos seguem em aprimoramento. Este portfólio apresenta o trabalho desenv
 | NutriVet | Organiza avaliação nutricional, alternativas alimentares e acompanhamento de cães e gatos. | Python, FastAPI, SQLite, JavaScript, ReportLab | [Estudo de caso](nutrivet.md) |
 | Gerador de orçamentos | Compara até três opções de tratamento e prepara uma proposta para impressão ou WhatsApp. | HTML, CSS, JavaScript, localStorage | [Versão de demonstração](orcamentos.html) |
 | Receituário e requisição de exames | Reaproveita os dados do atendimento e gera um documento imprimível a partir da aba ativa. | HTML, CSS, JavaScript, IndexedDB | [Versão de demonstração](documentos.html) |
+
+## Projetos pessoais
+
+Dois aplicativos em aprimoramento que transformam mensagens do dia a dia em registros estruturados. Nos dois, a pessoa revisa uma prévia antes de salvar.
+
+| Projeto | O que resolve | Tecnologias | Onde ver |
+| --- | --- | --- | --- |
+| NutriVoice | Facilita o registro de refeições por voz ou texto e o acompanhamento da alimentação ao longo do tempo. | TypeScript, Telegram, Cloudflare Workers, D1, Workers AI | [Estudo de caso](#nutrivoice) |
+| FinVoice | Facilita o lançamento de despesas da família e a visualização de faturas e compromissos futuros. | TypeScript, Telegram, Cloudflare Workers, D1, Workers AI | [Estudo de caso](#finvoice) |
+
+### NutriVoice
+
+A ideia foi reduzir o trabalho de registrar uma refeição no celular. Uma mensagem como “duas colheres de arroz e uma concha de feijão” vira uma prévia com alimentos, quantidades estimadas e fontes. O painel privado reúne consumo, evolução do peso e histórico de metas.
+
+O aplicativo usa transcrição de áudio e consulta referências da TACO, do IBGE e do Open Food Facts. O catálogo preserva a origem de cada item. O painel distingue dias completos de dias com registro parcial para que entradas ausentes não sejam tratadas como consumo zero.
+
+### FinVoice
+
+O projeto nasceu para facilitar o registro de despesas por duas pessoas em um painel compartilhado. Uma mensagem como “almoço de R$ 40 no Pix e gasolina de R$ 120 no crédito” gera dois lançamentos para revisão. O painel reúne categorias, cartões, faturas, parcelas e contas recorrentes.
+
+Uma decisão central foi separar o valor da compra na data em que ocorreu, os compromissos de cada mês e os pagamentos efetivamente realizados. Isso permite acompanhar uma compra parcelada sem contar de novo o mesmo gasto quando a fatura é paga.
 
 ## Como experimentar as demonstrações
 
