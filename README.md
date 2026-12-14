@@ -4,6 +4,8 @@ Projetos de software desenvolvidos por **Guilherme Vicente Justino**, médico-ve
 
 Os projetos seguem em aprimoramento. Este portfólio apresenta esse trabalho por meio de estudos de caso e versões demonstrativas. Os HTMLs publicados usam dados e configurações fictícios para mostrar como as ferramentas funcionam.
 
+**Para explorar por interesse** · [Análise em SQL](#finvoice) · [Qualidade dos dados](#nutrivoice) · [Sincronização de agenda](impulso-gestao.md) · [Testar as demonstrações](#como-experimentar-as-demonstrações)
+
 ## Projetos da Impulso
 
 | Projeto | O que resolve | Tecnologias | Onde ver |
@@ -34,6 +36,21 @@ O aplicativo usa transcrição de áudio e consulta referências da TACO, do IBG
 O projeto nasceu para facilitar o registro de despesas por duas pessoas em um painel compartilhado. Uma mensagem como “almoço de R$ 40 no Pix e gasolina de R$ 120 no crédito” gera dois lançamentos para revisão. O painel reúne categorias, cartões, faturas, parcelas e contas recorrentes.
 
 Uma decisão central foi separar o valor da compra na data em que ocorreu, os compromissos de cada mês e os pagamentos efetivamente realizados. Isso permite acompanhar uma compra parcelada sem contar de novo o mesmo gasto quando a fatura é paga.
+
+#### Quanto foi gasto em fevereiro?
+
+No [exemplo em SQL](exemplos/finvoice.sql), uma compra de R$ 300 em janeiro foi dividida em três parcelas a partir de fevereiro. Em fevereiro houve outra compra de R$ 50, cobrada integralmente na mesma fatura. A resposta depende da pergunta.
+
+| Mês | Novas compras | Parcelas na fatura | Pagamentos realizados |
+| --- | ---: | ---: | ---: |
+| Janeiro | R$ 300 | R$ 0 | R$ 0 |
+| Fevereiro | R$ 50 | R$ 150 | R$ 150 |
+| Março | R$ 0 | R$ 100 | R$ 100 |
+| Abril | R$ 0 | R$ 100 | R$ 0 |
+
+Em fevereiro, foram **R$ 50 em compras novas** e **R$ 150 de saída de caixa**. O pagamento quita a fatura. Contá-lo como outra compra duplicaria despesas.
+
+Para reproduzir a tabela, execute o [arquivo completo](exemplos/finvoice.sql) em SQLite. A consulta usa dados fictícios e pode ser executada em uma base vazia. É uma demonstração independente do código do aplicativo.
 
 ## Como experimentar as demonstrações
 
