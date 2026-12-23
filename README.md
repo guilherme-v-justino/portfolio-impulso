@@ -4,7 +4,14 @@ Projetos de software desenvolvidos por **Guilherme Vicente Justino**, médico-ve
 
 Os projetos seguem em aprimoramento. Este portfólio apresenta esse trabalho por meio de estudos de caso e versões demonstrativas. Os HTMLs publicados usam dados e configurações fictícios para mostrar como as ferramentas funcionam.
 
-**Para explorar por interesse** · [Análise em SQL](#finvoice) · [Qualidade dos dados](#nutrivoice) · [Sincronização de agenda](impulso-gestao.md) · [Testar as demonstrações](#como-experimentar-as-demonstrações)
+**Para explorar por interesse** · [Indicadores em Excel](pequenos-observadores.md) · [Regras de negócio e qualidade de dados](impulso-gestao.md) · [Análise em SQL](#finvoice) · [Qualidade dos dados](#nutrivoice) · [Testar as demonstrações](#como-experimentar-as-demonstrações)
+
+## Projetos de dados
+
+- [Pequenos Observadores](pequenos-observadores.md): organização de 115 registros de 23 estudantes em duas turmas e definição de cinco indicadores em Excel. Estudo de caso sem dados pessoais.
+- [Impulso Gestão](impulso-gestao.md): modelagem dos estados de atendimento e regras de disponibilidade de sessões, usando Python e SQLite.
+- [FinVoice](#finvoice): exemplo reproduzível de compras, parcelas e fluxo de caixa em SQL.
+- [NutriVoice](#nutrivoice): preservação da origem das informações nutricionais e distinção entre registros parciais e consumo zero.
 
 ## Projetos da Impulso
 
